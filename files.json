@@ -1,0 +1,14 @@
+{
+    "5d059ca1-5afd-4602-bc9a-b5de20c8d5ff": {
+        "owner": "admin",
+        "encrypted_path": "secure_storage\\5d059ca1-5afd-4602-bc9a-b5de20c8d5ff.enc",
+        "original_name": "example.txt",
+        "unlock_time": 1778756961.2566013
+    },
+    "03R8QU": {
+        "owner": "admin",
+        "encrypted_path": "secure_storage\\03R8QU.enc",
+        "original_name": "example.txt",
+        "unlock_time": 1778757624.6513188
+    }
+}
